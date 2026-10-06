@@ -1,0 +1,9 @@
+{
+  "name": "nas-test-webops-qa-1",
+  "version": "1.0.0",
+  "description": "QA fixture: single-service app, Dockerfile only (no docker-compose).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
