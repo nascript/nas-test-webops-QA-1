@@ -1,5 +1,6 @@
-# Changelog
-
-- health endpoint
+# Changelog
+
+- health endpoint
 - empty body fix
 - dependency bump
+- request logging
