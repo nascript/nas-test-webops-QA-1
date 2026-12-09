@@ -1,8 +1,9 @@
-# Changelog
-
-- health endpoint
-- empty body fix
-- dependency bump
-- request logging
+# Changelog
+
+- health endpoint
+- empty body fix
+- dependency bump
+- request logging
 - log format fix
 - config loader
+- new routes
