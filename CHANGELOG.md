@@ -1,4 +1,5 @@
-# Changelog
-
+# Changelog
+
 - health endpoint
 - empty body fix
+- dependency bump
