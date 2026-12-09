@@ -1,0 +1,3 @@
+# Changelog
+
+- health endpoint
